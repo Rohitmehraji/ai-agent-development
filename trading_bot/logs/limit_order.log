@@ -1,0 +1,1 @@
+2026-03-19 05:07:09 | INFO | trading_bot | Dry-run enabled; order not sent | payload={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'timeInForce': 'GTC', 'price': '150000'}
